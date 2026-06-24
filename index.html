@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LASU Street — The best blog on Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo-link" id="logoLink">
+        <div class="logo-glow"></div>
+        <img src="images/lasu-logo.png" alt="LASU Street logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-title">LASU STREET</span>
+          <span class="logo-sub">The Campus Blog</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" id="desktopNav">
+        <a href="#home" class="nav-link active" data-section="home">
+          <span class="nav-text">Home</span>
+          <span class="nav-glow"></span>
+        </a>
+        <a href="#news" class="nav-link" data-section="news">
+          <span class="nav-text">News</span>
+          <span class="nav-glow"></span>
+        </a>
+        <a href="#about" class="nav-link" data-section="about">
+          <span class="nav-text">About Us</span>
+          <span class="nav-glow"></span>
+        </a>
+        <a href="#news" class="nav-cta">
+          <span class="cta-text">Latest</span>
+          <span class="cta-shine"></span>
+        </a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" class="mobile-link" data-section="home">Home</a>
+      <a href="#news" class="mobile-link" data-section="news">News</a>
+      <a href="#about" class="mobile-link" data-section="about">About Us</a>
+      <a href="#news" class="mobile-cta">Latest Stories</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero-bg.jpg" alt="LASU campus" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="live-badge reveal" data-delay="0">
+        <span class="live-dot"></span>
+        <span class="live-text">Live · <span id="liveTime">--:--:--</span></span>
+      </div>
+
+      <h1 class="hero-title reveal" data-delay="1">
+        The <span class="gradient-text">Best Blog</span><br />
+        on <span class="yellow-text">LASU</span> Campus
+      </h1>
+
+      <p class="hero-desc reveal" data-delay="2">
+        Breaking news, student stories, sports, culture and the everyday hustle from Ojo to Epe — updated round the clock.
+      </p>
+
+      <div class="hero-btns reveal" data-delay="3">
+        <a href="#news" class="btn btn-primary">Read Latest News</a>
+        <a href="#about" class="btn btn-outline">About Us</a>
+      </div>
+    </div>
+
+    <!-- Ticker -->
+    <div class="ticker-bar">
+      <span class="ticker-label">BREAKING</span>
+      <div class="ticker-track">
+        <div class="ticker-content" id="tickerContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED NEWS -->
+  <section class="news-section" id="news">
+    <div class="section-header reveal">
+      <div class="section-label">Top Stories</div>
+      <h2 class="section-title">Fresh from <span class="yellow-text">Campus</span></h2>
+    </div>
+
+    <div class="news-grid" id="newsGrid"></div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip reveal">
+    <div class="cta-inner">
+      <h3 class="cta-title">Never miss a beat on campus</h3>
+      <p class="cta-desc">From SUG drama to inter-faculty derbies — LASU Street brings it first.</p>
+      <a href="#news" class="btn btn-white">Explore the Newsroom</a>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about">
+    <div class="about-bg">
+      <img src="images/hero-bg.jpg" alt="LASU campus background" class="about-bg-img" />
+      <div class="about-overlay"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-intro reveal">
+        <img src="images/lasu-logo.png" alt="LASU Street logo" class="about-logo" />
+        <div class="about-text">
+          <div class="section-label">About Us</div>
+          <h2 class="section-title">The voice of <span class="yellow-text">LASU</span></h2>
+          <p class="about-body">
+            LASU Street started as a WhatsApp broadcast in a Faculty of Science group chat and grew into the most-read student blog at Lagos State University. We cover news, sports, culture, tech, and the everyday moments that make Ojo home.
+          </p>
+        </div>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card reveal" data-delay="0">
+          <div class="value-icon"></div>
+          <h3 class="value-title">By Students, For Students</h3>
+          <p class="value-body">Every story is written by LASU students who live the campus experience daily.</p>
+        </div>
+        <div class="value-card reveal" data-delay="1">
+          <div class="value-icon"></div>
+          <h3 class="value-title">Truth First</h3>
+          <p class="value-body">We report facts straight — no spin, no padding, just what's happening on the ground.</p>
+        </div>
+        <div class="value-card reveal" data-delay="2">
+          <div class="value-icon"></div>
+          <h3 class="value-title">Culture &amp; Community</h3>
+          <p class="value-body">From Faculty Week to Cultural Day, we celebrate every shade of LASU life.</p>
+        </div>
+      </div>
+
+      <div class="contact-box reveal">
+        <h3 class="contact-title">Got a story?</h3>
+        <p class="contact-desc">Send tips, photos, or campus drama to our newsroom.</p>
+        <a href="mailto:tips@lasustreet.ng" class="btn btn-white">tips@lasustreet.ng</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">LASU STREET</span>
+      <span class="footer-copy">&copy; 2026 LASU Street · The Campus Pulse · Ojo, Lagos</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
